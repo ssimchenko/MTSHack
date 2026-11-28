@@ -12,15 +12,15 @@ Built by team **AIblanki** for the MTS AI track at Hack&Change 2026. The interfa
 
 ### Assistant workspace
 
-![Assistant workspace](docs/screenshots/assistant.png)
+![Assistant workspace](docs/screenshots/assistant.jpg)
 
 ### Chat prompts and message input
 
-![Chat prompts and message input](docs/screenshots/chat-controls.png)
+![Chat prompts and message input](docs/screenshots/chat-controls.jpg)
 
 ### Contact form
 
-![Contact form](docs/screenshots/lead-form.png)
+![Contact form](docs/screenshots/lead-form.jpg)
 
 ## Frontend contribution
 
