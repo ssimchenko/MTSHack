@@ -1,6 +1,35 @@
 # MTS EnergyTool — AI Business Consultant
 
-An AI-powered assistant that helps businesses explore energy management solutions through a conversational interface. Built by team **AIblanki** for the MTS AI track at Hack&Change 2026.
+> A conversational interface that helps businesses explore energy management solutions.
+
+![React](https://img.shields.io/badge/React-19-087ea4?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-tested-6e9f18?logo=vitest&logoColor=white)
+
+**Hackathon team project · Frontend Developer: [Alexander Simchenko](https://github.com/ssimchenko)**
+
+Built by team **AIblanki** for the MTS AI track at Hack&Change 2026. The interface is in Russian.
+
+## Preview
+
+### Assistant workspace
+
+![Assistant workspace](docs/screenshots/assistant.png)
+
+### Chat prompts and message input
+
+![Chat prompts and message input](docs/screenshots/chat-controls.png)
+
+### Contact form
+
+![Contact form](docs/screenshots/lead-form.png)
+
+## Frontend contribution
+
+I built the React interface for the consultant, including the chat workspace, suggested prompts, message state, contact form and debug panel. I connected the interface to the Go API, added routing and improved form accessibility and phone number formatting.
+
+- **Chat experience:** message input, suggested questions, loading and error states, and restored conversation history.
+- **Lead form:** contact fields, phone formatting, validation and explicit consent.
+- **Integration:** HTTP requests to the backend and a debug panel for response sources.
+- **Quality:** component tests with Vitest and Testing Library, TypeScript and ESLint.
 
 The prototype combines a React chat interface, a Go API and a retrieval-augmented generation (RAG) service. It uses a knowledge base to answer questions, maintains conversation history and collects contact details when a client requests a follow-up.
 
@@ -29,10 +58,6 @@ OpenAI-compatible model provider
 ```
 
 The Go service manages chats and applications. The AI service retrieves context and generates responses through a configured external provider.
-
-## My contribution
-
-I worked on the frontend: the chat interface, application form, debug panel, routing, API integration, accessibility fixes and phone number formatting. The project was built as a team; backend and AI work belong to their respective contributors.
 
 ## Tech stack
 
